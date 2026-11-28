@@ -66,6 +66,7 @@
               {{ ollama_container_network }}
           register: ollama_network_deletion_result
           changed_when: ollama_container_network in ollama_network_deletion_result.stdout
+          failed_when: ollama_network_deletion_result.rc != 0 and 'not found' not in ollama_network_deletion_result.stderr
 
 - name: Check existence of Ollama local data path
   ansible.builtin.stat:
