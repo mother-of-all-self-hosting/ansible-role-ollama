@@ -6,7 +6,7 @@
     "ollama_hardware_acceleration: rocm pulls the -rocm flavour of the same version, which versioning=semver on the annotation in defaults/main.yml skips as a prerelease. Ollama publishes it together with the plain tag (0.40.4, 0.40.5 and 0.40.6 were each pushed within seconds of their -rocm tags), so a bump does not reach ROCm users before their image exists."
   ],
   "extends": [
-    "github>mother-of-all-self-hosting/renovate-config#v1.3.0",
-    "github>mother-of-all-self-hosting/renovate-config//patch-automerge#v1.3.0"
+    "github>mother-of-all-self-hosting/renovate-config#v1.4.0",
+    "github>mother-of-all-self-hosting/renovate-config//patch-automerge#v1.4.0"
   ]
 }
